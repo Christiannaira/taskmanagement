@@ -1,8 +1,10 @@
 function App() {
    return (
       <>
-         <div>
-            <button>Open Task Management</button>
+         <div className="flex justify-center items-center h-screen">
+            <button className="px-7 py-4 bg-yellow-400 rounded-lg cursor-pointer hover:scale-110 transition-transform duration-300 ease-in-out">
+               Open Task Management
+            </button>
          </div>
       </>
    );
